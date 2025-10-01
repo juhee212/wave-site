@@ -11,7 +11,7 @@ const Navbar = () => {
       <div className="container">
         <nav className="navbar">
           <div className="logo">
-            <Link to="/">SOLUTION WAVE</Link>
+            <Link to="/"><img src=''></img></Link>
           </div>
           <ul className="nav-links">
             <li><a href="/#servicos">Serviços</a></li>
